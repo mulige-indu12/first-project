@@ -1,0 +1,10 @@
+const n1=prompt('enter a first +integer: ');
+const n2=prompt('enter a first +integer: ');
+let min =(n1>n2) ? num1:num2;
+while (true){
+  if (min % n1 == 0 && min % n2 == 0){
+    console.log(`lcm of ${n1} and ${n2} is ${min}`);
+
+  }
+  min++;
+}
